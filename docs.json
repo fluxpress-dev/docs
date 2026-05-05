@@ -1,0 +1,125 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "Fluximage",
+  "description": "AI-powered image optimization — compress, convert, and enrich images with alt text and SEO filenames at scale.",
+  "colors": {
+    "primary": "#9b7aff",
+    "light": "#f3efff",
+    "dark": "#0c0f11"
+  },
+  "favicon": "/favicon.ico",
+  "icons": {
+    "library": "lucide"
+  },
+  "styling": {
+    "eyebrows": "breadcrumbs"
+  },
+  "contextual": {
+    "options": ["copy", "view", "assistant", "mcp", "add-mcp"]
+  },
+  "navigation": {
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Home",
+          "icon": "house",
+          "href": "/"
+        },
+        {
+          "anchor": "Dashboard",
+          "icon": "layout-dashboard",
+          "href": "https://fluximage.app/dashboard"
+        }
+      ]
+    },
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "icon": "rocket",
+            "expanded": true,
+            "pages": [
+              "introduction",
+              "quickstart",
+              "plans"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "icon": "sparkles",
+            "expanded": true,
+            "pages": [
+              "features/image-compression",
+              "features/ai-alt-text",
+              "features/seo-rename",
+              "features/watermarking",
+              "features/batch-processing"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "icon": "settings",
+            "expanded": true,
+            "pages": [
+              "settings/api-keys",
+              "settings/authorized-domains",
+              "settings/credits-usage"
+            ]
+          },
+          {
+            "group": "Help",
+            "icon": "life-buoy",
+            "expanded": true,
+            "pages": [
+              "troubleshooting",
+              "faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "icon": "book-open",
+            "expanded": true,
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "icon": "code",
+            "expanded": true,
+            "pages": [
+              "api/compress",
+              "api/usage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [],
+    "primary": {
+      "type": "button",
+      "label": "Start for free",
+      "href": "https://fluximage.app/sign-up"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/fluxpress-dev/fluximage"
+    }
+  }
+}

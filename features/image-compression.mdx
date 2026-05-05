@@ -1,0 +1,48 @@
+---
+title: 'Image compression: formats, quality, and dimensions'
+description: 'Reduce image file sizes by up to 80% by converting to WebP or AVIF, adjusting quality between 40–100, and setting optional max width or height limits.'
+---
+
+Fluximage compresses your images server-side and converts them to the format you choose. Every image you upload is re-encoded at the quality level you set, with the option to cap its dimensions before output. The result is a smaller, web-ready file you can download individually or as a ZIP.
+
+## Output formats
+
+Choose one format per batch. All images in the batch are converted to that format.
+
+| Format | Best for | Typical size reduction |
+|--------|----------|----------------------|
+| **WebP** | Web pages, general use | ~80% vs. original JPEG |
+| **AVIF** | Maximum compression, modern browsers | Smaller than WebP at equivalent quality |
+| **JPEG** | Broad compatibility, older systems | Moderate |
+| **PNG** | Transparency, lossless output | Varies |
+
+**WebP** is the most broadly supported modern format and delivers the best balance between compression and compatibility. Use it for most web projects.
+
+**AVIF** achieves even higher compression than WebP but requires a more recent browser. Choose it when you need the smallest possible files and your audience uses up-to-date browsers.
+
+**JPEG** is the safe fallback for systems that don't support modern formats—email clients, some CMSes, and legacy apps.
+
+**PNG** uses lossless compression. The quality slider has no effect on PNG output; the file is always encoded at maximum fidelity. Use PNG when you need pixel-perfect results or transparency.
+
+## Quality
+
+The quality slider controls how aggressively Fluximage compresses each image. It applies to WebP, AVIF, and JPEG output.
+
+- **Range:** 40–100
+- **Default:** 82
+
+Lower values produce smaller files with more visible compression artifacts. Higher values preserve more detail but result in larger files. Values below 60 are noticeable on photos; values above 90 produce files that are close to lossless in size.
+
+<Tip>
+For most web use, **WebP at 80–85% quality** is the sweet spot. You get roughly 80% file size reduction with no perceptible quality loss on typical product photos and hero images.
+</Tip>
+
+## Dimension limits
+
+You can optionally set a maximum width, maximum height, or both. Fluximage resizes any image that exceeds these limits before compressing it.
+
+- Aspect ratio is always preserved — the image is scaled down proportionally.
+- Images smaller than your specified dimensions are never upscaled.
+- Leave both fields empty to keep images at their original dimensions.
+
+These limits apply to the entire batch. If you need different sizes for different images, process them in separate batches.

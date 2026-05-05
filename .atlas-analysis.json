@@ -1,0 +1,91 @@
+{
+  "projectType": "saas",
+  "projectName": "Fluximage",
+  "projectDescription": "AI-powered image optimization SaaS that compresses, converts, and enriches images with alt text and SEO filenames in bulk.",
+  "theme": "luma",
+  "primaryColor": "#9b7aff",
+  "lightColor": "#f3efff",
+  "darkColor": "#0c0f11",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "plans"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/image-compression",
+              "features/ai-alt-text",
+              "features/seo-rename",
+              "features/watermarking",
+              "features/batch-processing"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "settings/api-keys",
+              "settings/authorized-domains",
+              "settings/credits-usage"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "troubleshooting",
+              "faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/compress",
+              "api/usage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Batch image compression up to 20 images per request",
+    "Convert images to WebP, AVIF, JPEG, and PNG formats",
+    "AI-powered alt text generation using OpenAI Vision (GPT-4o mini)",
+    "AI-powered SEO filename renaming",
+    "Batch watermarking with position, scale, and opacity controls",
+    "Credit-based usage system with monthly limits per plan",
+    "API key management for programmatic access (Agency plan)",
+    "Domain whitelisting for WordPress plugin integration (coming soon)"
+  ],
+  "publicApiSurface": [
+    "POST /api/compress — compress and optimize images with format/quality/AI options",
+    "GET /api/usage — retrieve current credit balance and plan limits",
+    "GET /api/user/api-key — retrieve active API key",
+    "POST /api/user/api-key — generate a new API key",
+    "GET /api/user/domains — list authorized domains",
+    "POST /api/user/domains — add an authorized domain",
+    "DELETE /api/user/domains — remove an authorized domain",
+    "GET /api/user/history — retrieve recent compression session history",
+    "POST /api/checkout — initiate Stripe checkout for plan upgrade or top-up"
+  ]
+}
